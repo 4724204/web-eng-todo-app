@@ -1,8 +1,13 @@
-export default function TodoPage() {
+import { todos } from "@/lib/todos-data";
+import { AddTodoForm } from "./components/AddTodoForm";
+import { TodoList } from "./components/TodoList";
+
+export default function TodosPage() {
   return (
-    <main>
+    <main> 
       <h1>TODO</h1>
-      <p>今後一覧を作る</p>
+      <AddTodoForm />
+      <TodoList todos={todos} />
     </main>
   );
 }
